@@ -186,7 +186,7 @@ export function EnvelopeOpener({ onEnvelopeOpen, guestName }: EnvelopeOpenerProp
                 <span className="h-px w-12 bg-gradient-to-l from-transparent to-[#d8b78c]/70" />
               </div>
               <h1 className="font-script text-2xl md:text-6xl tracking-[0.05em] text-[#8c6a16] capitalize">
-                Nipuni <span className="text-secondary/80">&amp;</span> Ravindu
+                Krevin <span className="text-secondary/80">&amp;</span> Pragya
               </h1>
             </motion.div>
 
@@ -235,7 +235,7 @@ export function EnvelopeOpener({ onEnvelopeOpen, guestName }: EnvelopeOpenerProp
                   className="relative z-10"
                 >
                   <img
-                    src="/ChatGPT_Image_May_8__2026__03_11_04_AM-removebg-preview.png"
+                    src="/images/envelope-kp.png"
                     alt="Wedding Envelope"
                     className="w-[450px] h-auto drop-shadow-[0_20px_50px_rgba(0,0,0,0.3)]"
                   />

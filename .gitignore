@@ -8,3 +8,10 @@ node_modules/
 .next/
 .env*.local
 .DS_Store
+# Full-size source images (web-sized copies live in public/images)
+public/pre/
+public/Botanical Monogram Envelope with Blossoms.png
+public/Elegant Olive Green KP Monogram.png
+
+# TypeScript build cache
+*.tsbuildinfo

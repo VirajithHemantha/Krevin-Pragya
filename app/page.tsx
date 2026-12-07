@@ -47,13 +47,13 @@ function HomeContent() {
           <ParentsSection />
 
           <CeremonyDetails />
-          <SimpleImageSection imageSrc="/1.jpeg" />
+          <SimpleImageSection imageSrc="/images/couple-3.jpg" />
           <CountdownSection />
-          <SimpleImageSection imageSrc="/2.jpeg" />
+          <SimpleImageSection imageSrc="/images/couple-1.jpg" />
 
           <VenueLocation />
           <RSVPSection guestName={personalizedName} />
-          <SimpleImageSection imageSrc="/3.jpeg" objectPosition="object-bottom" useFullImage />
+          <SimpleImageSection imageSrc="/images/couple-4.jpg" objectPosition="object-bottom" useFullImage />
           <BlessingsSection />
           <FooterSection />
         </>

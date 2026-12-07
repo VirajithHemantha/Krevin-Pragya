@@ -100,9 +100,9 @@ export default function RSVPSection({ guestName }: { guestName?: string }) {
           >
             <div className="relative flex h-full w-full items-center justify-center rounded-full bg-white overflow-hidden">
               <img
-                src="/Screenshot 2026-05-08 031308.png"
+                src="/images/monogram-kp.png"
                 alt="Monogram"
-                className="w-full h-full object-contain p-2"
+                className="w-full h-full object-contain p-5 md:p-7"
               />
             </div>
 
@@ -140,8 +140,8 @@ export default function RSVPSection({ guestName }: { guestName?: string }) {
             </span>
           </h2>
           <p className="mx-auto mt-8 max-w-lg text-lg text-[#7b6259] leading-relaxed">
-            Please respond by 10.07.2026. <br />
-            <span className="font-bold text-[#bf7752]">Ravindu | Nipuni</span>
+            Please respond by 26.12.2026. <br />
+            <span className="font-bold text-[#bf7752]">Krevin | Pragya</span>
           </p>
         </motion.div>
 
