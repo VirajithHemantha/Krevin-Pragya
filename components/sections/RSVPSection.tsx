@@ -46,7 +46,7 @@ export default function RSVPSection({ guestName }: { guestName?: string }) {
       setSubmitted(true);
       setTimeout(() => {
         setSubmitted(false);
-        setFormData({ name: '', attending: 'yes' });
+        setFormData({ name: guestName || '', attending: 'yes' });
       }, 4000);
     } catch (error) {
       setSubmitError('Unable to submit right now. Please try again.');

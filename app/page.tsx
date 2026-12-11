@@ -1,4 +1,5 @@
 'use client';
+import { buildDisplayName } from '@/lib/guest';
 
 import { useState, useEffect, Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
@@ -23,7 +24,7 @@ function HomeContent() {
 
   const guestName = searchParams.get('to');
   const guestTitle = searchParams.get('t');
-  const personalizedName = guestName ? `${guestTitle ? guestTitle + ' ' : ''}${guestName}` : '';
+  const personalizedName = buildDisplayName(guestTitle, guestName);
 
   useEffect(() => {
     const html = document.documentElement;
@@ -54,7 +55,7 @@ function HomeContent() {
           <VenueLocation />
           <RSVPSection guestName={personalizedName} />
           <SimpleImageSection imageSrc="/images/couple-4.jpg" objectPosition="object-bottom" useFullImage />
-          <BlessingsSection />
+          <BlessingsSection guestName={personalizedName} />
           <FooterSection />
         </>
       )}

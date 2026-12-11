@@ -8,7 +8,7 @@ interface SubmitPayload {
 }
 
 export async function submitToGoogleSheets(payload: SubmitPayload): Promise<void> {
-  const scriptUrl = process.env.NEXT_PUBLIC_GOOGLE_SCRIPT_URL;
+  const scriptUrl = 'https://script.google.com/macros/s/AKfycbz4YaTOe7cdWtLJZT233LEtHG0_0M-SBkqfMnfXmuACYDoQbSDliE5uZRN-YjGqWFrJzg/exec';
 
   if (!scriptUrl) {
     throw new Error('Missing NEXT_PUBLIC_GOOGLE_SCRIPT_URL');

@@ -22,6 +22,19 @@ const pinyonScript = Pinyon_Script({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://krevin-pragya-wedding.vercel.app'),
+  openGraph: {
+    title: 'Krevin & Pragya — Wedding Invitation',
+    description: 'Join us as we celebrate our wedding on Saturday, 16 January 2027.',
+    url: '/',
+    siteName: 'Krevin & Pragya Wedding',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Krevin & Pragya — Wedding Invitation',
+    description: 'Join us as we celebrate our wedding on Saturday, 16 January 2027.',
+  },
   title: 'KREVIN & PRAGYA Wedding',
   description: 'Join us as we celebrate the wedding of Krevin and Pragya on January 16, 2027.',
   generator: 'v0.app',
